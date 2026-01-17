@@ -1,0 +1,21 @@
+<%- include("header.ejs") %>
+    
+    <form class="comment-form" method="post" action="/submit">
+         <p class="main-heading"> Words that leave footprints  🤟  </p>
+        <div>
+            <textarea class="title-input" rows="1" id="Title" name="title"
+                placeholder="Title of your article" autofocus=""></textarea>
+        </div>
+         <div>
+            <textarea class="title-input" rows="1" id="subtitle" name="subtitle"
+                placeholder="Description" autofocus=""></textarea>
+        </div>
+         <div>
+            <textarea class="title-input" rows="10" id="writing" name="writing"
+                placeholder="Start writing here ........ " autofocus=""></textarea>
+        </div>
+        
+        <button type="submit">Upload!</button>
+    </form>
+
+    <%- include("footer.ejs") %>

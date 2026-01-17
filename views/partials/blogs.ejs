@@ -1,0 +1,16 @@
+<%- include("header.ejs") %>
+    <div class="side-heading">
+        <h1 class="main-heading">All Blogs 🤟 </h1>
+        <ul class="blog-list">
+            <% blogs.forEach(blog=> { %>
+                <li>
+                    <a href="/blogs/<%= blog.id %>">
+                        <%= blog.Title %>
+                    </a>
+                </li>
+                <% }) %>
+        </ul>
+
+    </div>
+
+    <%- include("footer.ejs") %>

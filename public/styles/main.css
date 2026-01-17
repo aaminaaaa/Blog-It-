@@ -1,0 +1,65 @@
+body {
+  background: #222;
+}
+
+footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  color: azure;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.my-navbar .nav-link {
+  font-family: "Poppins", sans-serif;
+}
+
+.my-navbar .nav-link.active {
+  color: hotpink;
+  font-family: "Gravitas One", serif;
+}
+.dropdown-item {
+  color: azure;
+  background: #222;
+}
+
+.main-heading {
+  color: hotpink;
+  font-family: "Gravitas One", serif;
+}
+
+.title-input {
+  width: 100%;
+  color: hotpink;
+}
+
+.comment-form {
+  
+  margin: 0 auto;
+  width: 50%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;         
+  padding-top: 70px;          
+}
+
+.comment-form > div {
+  width: 100%;
+}
+
+.blogs{
+  color: hotpink;
+}
+
+.side-heading{
+  padding-top: 50px;
+  padding-left: 50px;
+}
+
+.blog-list{
+  color: hotpink;
+  
+}

@@ -1,0 +1,19 @@
+<%- include("header.ejs") %>
+ <form class="comment-form" method="put" action="/submit">
+        <div>
+            <textarea class="title-input" rows="1" id="Title" name="title"
+                placeholder="Title of your article" autofocus=""><%= Title %></textarea>
+        </div>
+         <div>
+            <textarea class="title-input" rows="1" id="subtitle" name="subtitle"
+                placeholder="Description" autofocus=""> <%= Description %></textarea>
+        </div>
+         <div>
+            <textarea class="title-input" rows="3" id="writing" name="writing"
+                placeholder="Start writing here ........ " autofocus=""> <%= Content %></textarea>
+        </div>
+        
+        <button type="submit">Update!</button>
+    </form>
+
+<%- include("footer.ejs") %>
